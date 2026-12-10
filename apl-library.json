@@ -3,7 +3,7 @@
  "package": "topojson",
  "version": "1.0.0",
  "title": "مكتبة topojson للغة APL",
- "description": "مكتبة topojson للغة APL. كلمات عربية للغة APL تلف حزمة topojson.",
+ "description": "ترميز البيانات الجغرافية كطوبولوجيا بأسماء عربية: الدمج والقصّ.",
  "entry": "topojson_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
